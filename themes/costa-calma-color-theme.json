@@ -1,0 +1,188 @@
+{
+	"$schema": "vscode://schemas/color-theme",
+	"name": "Costa Calma",
+	"tokenColors": [
+		{
+			"name": "Comments",
+			"scope": [
+				"comment",
+				"punctuation.definition.comment"
+			],
+			"settings": {
+				"foreground": "#AA3731"
+			}
+		},
+		{
+			"name": "Strings",
+			"scope": [
+				"string",
+				"string.regexp",
+				"constant.other.symbol"
+			],
+			"settings": {
+				"foreground": "#448C27"
+			}
+		},
+		{
+			"name": "Strings: Escape Sequences",
+			"scope": "constant.character.escape",
+			"settings": {
+				"foreground": "#777777"
+			}
+		},
+		{
+			"name": "Numbers, Characters",
+			"scope": [
+				"constant.numeric",
+				"constant.character",
+				"constant.keyword",
+				"constant"
+			],
+			"settings": {
+				"foreground": "#7A3E9D"
+			}
+		},
+		{
+			"name": "Global definitions",
+			"scope": "entity.name",
+			"settings": {
+				"foreground": "#325CC0"
+			}
+		},
+		{
+			"name": "Punctuation",
+			"scope": "punctuation",
+			"settings": {
+				"foreground": "#777777"
+			}
+		},
+		{
+			"name": "Invalid",
+			"scope": "invalid",
+			"settings": {
+				"background": "#96000014",
+				"foreground": "#660000"
+			}
+		},
+		{
+			"name": "Extra: Diff Range",
+			"scope": [
+				"meta.diff.range",
+				"meta.diff.index",
+				"meta.separator"
+			],
+			"settings": {
+				"background": "#DDDDFF",
+				"foreground": "#434343"
+			}
+		},
+		{
+			"name": "Extra: Diff From",
+			"scope": "meta.diff.header.from-file",
+			"settings": {
+				"background": "#FFDDDD",
+				"foreground": "#434343"
+			}
+		},
+		{
+			"name": "Extra: Diff To",
+			"scope": "meta.diff.header.to-file",
+			"settings": {
+				"background": "#DDFFDD",
+				"foreground": "#434343"
+			}
+		},
+		{
+			"name": "Keywords",
+			"scope": [
+				"keyword - keyword.operator",
+				"keyword.control",
+				"storage",
+				"storage.type"
+			],
+			"settings": {
+				"foreground": "#0C0B08"
+			}
+		},
+		{
+			"name": "Variables",
+			"scope": [
+				"variable",
+				"entity.name.variable"
+			],
+			"settings": {
+				"foreground": "#0C0B08"
+			}
+		}
+	],
+	"colors": {
+		"foreground": "#0C0B08",
+		"focusBorder": "#CCCCCC",
+
+		"editor.background": "#FCFBF6",
+		"editor.foreground": "#000",
+		"editor.lineHighlightBackground": "#F0F0F0",
+		"editor.selectionBackground": "#BFDBFE",
+		"editor.selectionHighlightBackground": "#CFCFCF81",
+		"editorLineNumber.foreground": "#9DA39A",
+		"editorCursor.foreground": "#007ACC",
+		"editor.findMatchBackground": "#FFBC5D",
+		"editor.findMatchHighlightBackground": "#FFD86381",
+		"editorStickyScrollHover.background": "#EFEEE8",
+		"editorStickyScroll.shadow": "#E9E8E2",
+
+		"titleBar.activeBackground": "#F8F7F2",
+		"titleBar.inactiveBackground": "#F8F7F2",
+		"titleBar.activeForeground": "#0C0B08",
+		"titleBar.border": "#F0EFE9",
+
+		"editorGroupHeader.tabsBackground": "#E0DFDB",
+		"tab.inactiveBackground": "#E0DFDB",
+		"tab.border": "#D8D7D3",
+		"tab.activeBorderTop": "#D8D7D3",
+		"tab.selectedBorderTop": "#00000000",
+
+		"sideBar.background": "#F8F7F2",
+		"sideBarSectionHeader.background": "#E0DFDB",
+		"activityBar.background": "#F0F0F0",
+		"activityBar.foreground": "#007ACC",
+		"panel.background": "#F0F0F0",
+
+		"statusBar.background": "#E0DFDB",
+		"statusBar.foreground": "#0C0B08",
+		"statusBar.debuggingBackground": "#FFBC5D",
+		"statusBar.debuggingForeground": "#000",
+		"statusBar.noFolderBackground": "#7A3E9D",
+		"statusBar.noFolderForeground": "#fff",
+
+		"list.activeSelectionBackground": "#DDDDDD",
+		"list.activeSelectionForeground": "#000000",
+		"list.inactiveSelectionBackground": "#E6E6E6",
+		"list.focusHighlightForeground": "#007ACC",
+
+		"quickInputList.focusForeground": "#000000",
+		"quickInputList.focusBackground": "#DDDDDD",
+
+		"editorSuggestWidget.selectedBackground": "#DDDDDD",
+		"editorSuggestWidget.focusHighlightForeground": "#000000",
+		"editorSuggestWidget.highlightForeground": "#000000",
+		"editorSuggestWidget.selectedForeground": "#000000",
+
+		"terminal.ansiWhite": "#BBBBBB",
+		"terminal.ansiBlack": "#000000",
+		"terminal.ansiBlue": "#325CC0",
+		"terminal.ansiCyan": "#0083B2",
+		"terminal.ansiGreen": "#448C27",
+		"terminal.ansiMagenta": "#7A3E9D",
+		"terminal.ansiRed": "#AA3731",
+		"terminal.ansiYellow": "#CB9000",
+		"terminal.ansiBrightWhite": "#FFFFFF",
+		"terminal.ansiBrightBlack": "#777777",
+		"terminal.ansiBrightBlue": "#007ACC",
+		"terminal.ansiBrightCyan": "#00AACB",
+		"terminal.ansiBrightGreen": "#60CB00",
+		"terminal.ansiBrightMagenta": "#E64CE6",
+		"terminal.ansiBrightRed": "#F05050",
+		"terminal.ansiBrightYellow": "#FFBC5D"
+	}
+}

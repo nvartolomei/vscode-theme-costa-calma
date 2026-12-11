@@ -1,0 +1,32 @@
+{
+  "name": "theme-costa-calma",
+  "displayName": "Costa Calma Theme",
+  "description": "A minimal light theme with warm off-white backgrounds, based on Alabaster.",
+  "version": "0.1.0",
+  "publisher": "nvartolomei",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.77.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "light",
+    "minimal",
+    "warm"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Costa Calma",
+        "uiTheme": "vs",
+        "path": "./themes/costa-calma-color-theme.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nvartolomei/vscode-theme-costa-calma.git"
+  }
+}
