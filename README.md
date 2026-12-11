@@ -16,15 +16,13 @@ bar, and soft grey tabs and status bar.
 
 ## Related projects
 
-- [Alabaster Theme for Visual Studio Code](https://github.com/tonsky/vscode-theme-alabaster),
-  which Costa Calma is based on
 - [P3 Theme for Visual Studio Code](https://github.com/nvartolomei/vscode-theme-p3),
   a dark theme
+- [Alabaster Theme for Visual Studio Code](https://github.com/tonsky/vscode-theme-alabaster),
+  which Costa Calma is based on
 
 ## License
 
 Costa Calma is released under the MIT License. See [LICENSE.txt](LICENSE.txt).
 
 It is based on Alabaster by Nikita Prokopov, which is also MIT licensed.
-Alabaster's license requires keeping its copyright notice, so
-[LICENSE.txt](LICENSE.txt) lists it next to Costa Calma's.
