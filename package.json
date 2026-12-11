@@ -2,11 +2,19 @@
   "name": "theme-costa-calma",
   "displayName": "Costa Calma Theme",
   "description": "A minimal light theme with warm off-white backgrounds, based on Alabaster.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "nvartolomei",
   "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#FCFBF6",
+    "theme": "light"
+  },
   "engines": {
     "vscode": "^1.77.0"
+  },
+  "scripts": {
+    "vscode:prepublish": "node scripts/icon.mjs themes/costa-calma-color-theme.json | rsvg-convert -o icon.png"
   },
   "categories": [
     "Themes"
