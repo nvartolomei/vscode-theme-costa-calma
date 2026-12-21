@@ -152,8 +152,11 @@
 		"statusBar.foreground": "#0C0B08",
 		"statusBar.debuggingBackground": "#FFBC5D",
 		"statusBar.debuggingForeground": "#000",
-		"statusBar.noFolderBackground": "#7A3E9D",
-		"statusBar.noFolderForeground": "#fff",
+		"statusBar.noFolderBackground": "#E0DFDB",
+		"statusBarItem.prominentBackground": "#00000033",
+
+		"banner.background": "#B3B2AF",
+		"banner.iconForeground": "#0C0B08",
 
 		"list.activeSelectionBackground": "#DDDDDD",
 		"list.activeSelectionForeground": "#000000",
